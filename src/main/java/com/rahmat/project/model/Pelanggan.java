@@ -1,4 +1,4 @@
-package com.anla.project1.model;
+package com.rahmat.project.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

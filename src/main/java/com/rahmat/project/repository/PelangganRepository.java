@@ -1,6 +1,6 @@
-package com.anla.project1.repository;
+package com.rahmat.project.repository;
 
-import com.anla.project1.model.Pelanggan;
+import com.rahmat.project.model.Pelanggan;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

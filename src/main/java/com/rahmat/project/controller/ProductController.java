@@ -1,4 +1,4 @@
-package com.anla.project1.controller;
+package com.rahmat.project.controller;
 
 import java.util.List;
 
@@ -12,8 +12,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.anla.project1.model.Product;
-import com.anla.project1.service.ProductService;
+import com.rahmat.project.model.Product;
+import com.rahmat.project.service.ProductService;
 
 @RestController
 @RequestMapping("/api/products")

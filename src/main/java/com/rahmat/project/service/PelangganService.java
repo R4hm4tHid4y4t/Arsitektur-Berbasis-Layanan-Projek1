@@ -1,7 +1,7 @@
-package com.anla.project1.service;
+package com.rahmat.project.service;
 
-import com.anla.project1.model.Pelanggan;
-import com.anla.project1.repository.PelangganRepository;
+import com.rahmat.project.model.Pelanggan;
+import com.rahmat.project.repository.PelangganRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

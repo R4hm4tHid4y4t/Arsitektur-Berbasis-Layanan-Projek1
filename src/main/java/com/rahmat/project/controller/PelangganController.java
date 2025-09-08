@@ -1,7 +1,7 @@
-package com.anla.project1.controller;
+package com.rahmat.project.controller;
 
-import com.anla.project1.model.Pelanggan;
-import com.anla.project1.service.PelangganService;
+import com.rahmat.project.model.Pelanggan;
+import com.rahmat.project.service.PelangganService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

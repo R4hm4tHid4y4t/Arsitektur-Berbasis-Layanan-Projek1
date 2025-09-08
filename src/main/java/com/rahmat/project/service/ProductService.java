@@ -1,10 +1,10 @@
-package com.anla.project1.service;
+package com.rahmat.project.service;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import com.anla.project1.model.Product;
-import com.anla.project1.repository.ProductRepository;
+import com.rahmat.project.model.Product;
+import com.rahmat.project.repository.ProductRepository;
 
 @Service
 public class ProductService {
